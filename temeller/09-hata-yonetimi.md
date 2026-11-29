@@ -42,6 +42,8 @@ Hata: sıfıra bölünemez
 43
 ```
 
+▶ Çalıştır: `go run ./ornekler/09-hata-yonetimi`
+
 ---
 
 [← Struct ve Metotlar](08-struct-ve-metot.md) · [İçindekiler](../README.md#go-temelleri) · [Goroutine ve Kanallar →](10-goroutine-ve-kanal.md)
