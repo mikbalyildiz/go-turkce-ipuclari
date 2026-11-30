@@ -47,6 +47,8 @@ Kareler toplamı: 14
 Tüm işler bitti
 ```
 
+▶ Çalıştır: `go run ./ornekler/10-goroutine-ve-kanal`
+
 ---
 
 [← Hata Yönetimi](09-hata-yonetimi.md) · [İçindekiler](../README.md#go-temelleri)
