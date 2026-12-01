@@ -71,6 +71,8 @@ notlar := make(map[string]int) // make ile map bellekte oluşturulur
 notlar["ali"] = 90             // artık güvenle yazılabilir
 ```
 
+▶ Çalıştır: `go run ./ornekler/hata-01-nil-map`
+
 ---
 
 ## 2. Döngü değişkenini goroutine içinde kullanmak
