@@ -99,6 +99,8 @@ for i := 0; i < 3; i++ { // döngü her zamanki gibi
 }
 ```
 
+▶ Çalıştır: `go run ./ornekler/hata-02-dongu-degiskeni`
+
 ---
 
 ## 3. main'in goroutine'leri beklemeyeceğini unutmak
