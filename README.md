@@ -129,6 +129,8 @@ func main() {                        // program buradan başlar
 }                                    // artık güvenle bitebilir
 ```
 
+▶ Çalıştır: `go run ./ornekler/hata-03-main-beklemez`
+
 ---
 
 ## 4. defer sırasını yanlış bilmek
