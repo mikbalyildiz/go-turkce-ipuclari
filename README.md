@@ -169,6 +169,8 @@ for _, ad := range dosyalar {       // her dosya için
 }
 ```
 
+▶ Çalıştır: `go run ./ornekler/hata-04-defer-sirasi`
+
 ---
 
 ## 5. append sonrası slice'ların aynı diziyi paylaşması
