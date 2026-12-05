@@ -198,6 +198,8 @@ fmt.Println(a)          // [1 2 3 4]
 
 > Kısa yol: `b := a[:2:2]` yazarak kapasiteyi 2 ile sınırlayabilirsiniz. Bu durumda `append` yeni bir dizi oluşturur.
 
+▶ Çalıştır: `go run ./ornekler/hata-05-append-paylasim`
+
 ---
 
 ## 6. Hataları yok saymak
