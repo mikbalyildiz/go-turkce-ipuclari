@@ -223,6 +223,8 @@ if err != nil {                                   // hata var mı kontrol et
 fmt.Println(sayi * 2)                             // sadece geçerli değerle devam et
 ```
 
+▶ Çalıştır: `go run ./ornekler/hata-06-hata-yok-sayma`
+
 ---
 
 ## 7. interface nil tuzağı
