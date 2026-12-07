@@ -260,6 +260,8 @@ func islem() error {          // dönüş tipi error interface'i
 }
 ```
 
+▶ Çalıştır: `go run ./ornekler/hata-07-interface-nil`
+
 ---
 
 ## 8. range ile kopya üzerinde değişiklik yapmak
