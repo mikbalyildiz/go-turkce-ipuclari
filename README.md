@@ -288,6 +288,8 @@ for i := range liste {                         // indeks üzerinden dön
 fmt.Println(liste)                             // [{60} {70}]
 ```
 
+▶ Çalıştır: `go run ./ornekler/hata-08-range-kopya`
+
 ---
 
 ## 9. map'e aynı anda birden fazla goroutine'den yazmak
