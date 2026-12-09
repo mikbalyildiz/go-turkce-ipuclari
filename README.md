@@ -329,6 +329,8 @@ wg.Wait()                        // tüm goroutine'leri bekle
 
 > İpucu: Bu tür hataları bulmak için testleri `go test -race` ile çalıştırın.
 
+▶ Çalıştır: `go run -race ./ornekler/hata-09-esz-map-yazma`
+
 ---
 
 ## 10. Türkçe karakterli string'i byte ile işlemek
