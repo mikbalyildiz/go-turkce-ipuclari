@@ -357,6 +357,8 @@ fmt.Println(utf8.RuneCountInString(s))   // kopya oluşturmadan sayım: 4
 
 > Ek tuzak: `strings.ToUpper("i")` sonucu `"I"` olur, Türkçedeki `"İ"` değil. Türkçe büyük/küçük harf için `strings.ToUpperSpecial(unicode.TurkishCase, s)` kullanın.
 
+▶ Çalıştır: `go run ./ornekler/hata-10-turkce-string`
+
 ---
 
 ## Katkı
